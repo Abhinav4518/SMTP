@@ -1,0 +1,27 @@
+{
+  "name": "email-verification-module",
+  "version": "1.0.0",
+  "description": "SMTP-based email verification module with typo detection",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "jest --coverage",
+    "test:watch": "jest --watch",
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "dns": "^0.2.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "coverageDirectory": "coverage",
+    "collectCoverageFrom": [
+      "src/**/*.js"
+    ]
+  },
+  "keywords": ["email", "verification", "smtp", "mxlookup"],
+  "author": "",
+  "license": "MIT"
+}
